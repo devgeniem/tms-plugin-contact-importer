@@ -3,7 +3,7 @@
  * Plugin Name: TMS Contact Importer
  * Plugin URI: https://github.com/devgeniem/tms-plugin-contact-importer
  * Description: {{plugin-description}}
- * Version: 0.2.0
+ * Version: 0.2.1
  * Requires PHP: 8.1
  * Author: Geniem Oy
  * Author URI: https://geniem.com
